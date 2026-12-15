@@ -54,7 +54,6 @@ def main():
     parser.add_argument("--wrapper-dir", default=None)
     parser.add_argument("--output-dir", default="results/cdnet")
     parser.add_argument("--max-frames", type=int, default=0, help="0 means all available frames")
-    parser.add_argument("--warmup", type=int, default=150, help="Initial frames used for model warm-up")
     args = parser.parse_args()
 
     sequence = Path(args.sequence)
