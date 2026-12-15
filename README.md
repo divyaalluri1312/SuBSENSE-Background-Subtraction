@@ -65,3 +65,24 @@ The native SuBSENSE wrapper is an older C++/OpenCV integration. Compatibility wi
 ## Acknowledgement
 
 The algorithm is based on the research paper cited above. The Python wrapper/build reference is credited to [ethereon/subsense](https://github.com/ethereon/subsense). Please retain the original project's licence and attribution when using its source files.
+
+## Actual SuBSENSE Experiment Results
+
+**Dataset:** CDnet 2014 – Dynamic Background – fountain01
+
+**Method:** SuBSENSE (compiled native C++ implementation)
+
+| Metric | Result |
+|---|---:|
+| Frames processed | 1,184 |
+| Frames evaluated | 785 |
+| Precision | 0.661710 |
+| Recall | 0.879050 |
+| F1-score | 0.755051 |
+| IoU | 0.606491 |
+| Algorithm-call FPS | 60.772 |
+| Processing time | 19.482533 seconds |
+
+Evaluation uses CDnet ground-truth labels 0 and 255, excluding labels 50, 85 and 170. Frames outside the temporal ROI are excluded from scoring.
+
+Detailed results and per-frame timings are available in `results/fountain01/`.

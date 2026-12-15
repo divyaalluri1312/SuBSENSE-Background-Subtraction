@@ -111,9 +111,9 @@ def main():
                 mask_out = (prediction * 255).astype(np.uint8)
                 cv2.imwrite(str(masks_dir / f"{frame_path.stem}.png"), mask_out)
 
-                gt_path = gt_dir / f"{frame_path.stem}.png"
+                gt_path = gt_dir / f"gt{index:06d}.png"
                 if not gt_path.exists():
-                    gt_path = gt_dir / f"{frame_path.stem}.bmp"
+                    gt_path = gt_dir / f"gt{index:06d}.bmp"
                 if index < start_frame or index > end_frame or not gt_path.exists():
                     continue
                 gt = cv2.imread(str(gt_path), cv2.IMREAD_GRAYSCALE)

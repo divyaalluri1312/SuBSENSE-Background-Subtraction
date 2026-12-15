@@ -10,3 +10,7 @@ data/
 *.mp4
 *.avi
 *.mov
+
+# Keep actual CDnet experiment results
+!results/fountain01/
+!results/fountain01/**
