@@ -143,7 +143,6 @@ def main():
     summary = (
         f"Sequence: {sequence.name}\nMethod: {args.method}\n"
         f"Frames processed: {processed}\nFrames scored: {scored}\n"
-        f"Warm-up setting: {args.warmup} (note: subtractor initializes on first frame)\n"
         f"TP: {tp}\nFP: {fp}\nFN: {fn}\nTN: {tn}\n"
         f"Precision: {precision:.6f}\nRecall: {recall:.6f}\n"
         f"F1-score: {f1:.6f}\nIoU: {iou:.6f}\n"
